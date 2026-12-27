@@ -1,0 +1,14 @@
+[Unit]
+Description=AutoArchiver: Dateiänderungen versionieren
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/home/ralfkuns/venvs/fileVersionBackup/bin/python3 /home/ralfkuns/mnt/daten/code/Tools/fileVersionsBackUp/src/main.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

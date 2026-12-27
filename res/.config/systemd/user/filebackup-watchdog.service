@@ -1,0 +1,7 @@
+[Unit]
+Description=Watchdog-Check für AutoArchiver
+
+[Service]
+Type=simple
+ExecStart=/home/ralfkuns/venvs/fileVersionBackup/bin/python3 /home/ralfkuns/mnt/daten/code/Tools/fileVersionsBackUp/src/check_filebackup.py
+

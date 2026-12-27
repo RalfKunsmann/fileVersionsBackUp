@@ -1,0 +1,9 @@
+[Desktop Entry]
+Path=/mnt/intern2/fileVersionsBackUp
+Type=Application
+Exec=/home/ralfkuns/venvs/fileVersionBackup/bin/python /home/ralfkuns/mnt/daten/code/Tools/fileVersionsBackUp/src/main.py
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=AutoArchiver
+Comment=Hintergrundüberwachung von Dateiänderungen
